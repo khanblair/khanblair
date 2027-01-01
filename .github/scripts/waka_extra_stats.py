@@ -6,11 +6,14 @@ anmol098/waka-readme-stats action, and inject it into README.md between
 
 Every fetch is best-effort: missing or plan-gated data (e.g. no goals set,
 not on the public leaderboard) silently skips that section instead of
-failing the run. Only an auth failure (bad/missing API key) aborts the
-script, since that indicates a real misconfiguration.
+failing the run. An auth failure (bad/missing token) aborts the script,
+and so does fetching nothing at all, so the README section is never
+overwritten with a placeholder.
+
+WAKATIME_API_KEY must hold an OAuth access token from
+https://wakatime.com/oauth. API keys only work for editor plugins.
 """
 
-import base64
 import json
 import os
 import re
@@ -43,14 +46,13 @@ def request(path, params=None):
     if params:
         url += "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url)
-    token = base64.b64encode(_api_key().encode()).decode()
-    req.add_header("Authorization", f"Basic {token}")
+    req.add_header("Authorization", f"Bearer {_api_key()}")
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode())
     except urllib.error.HTTPError as e:
-        if e.code in (401, 403):
-            sys.exit(f"WakaTime auth failed ({e.code}) on {path} - check WAKATIME_API_KEY")
+        if e.code == 401:
+            sys.exit(f"WakaTime auth failed (401) on {path} - check the OAuth token in WAKATIME_API_KEY")
         print(f"::warning::WakaTime {path} returned HTTP {e.code}, skipping that section", file=sys.stderr)
         return None
     except (urllib.error.URLError, TimeoutError) as e:
@@ -273,7 +275,7 @@ def update_readme(content_md):
 def main():
     content = build_section()
     if content is None:
-        content = "_No additional WakaTime data available yet (check your plan/API key/goals)._"
+        sys.exit("No WakaTime data fetched - README left unchanged")
     update_readme(content)
 
 
