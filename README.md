@@ -157,38 +157,38 @@ Swift                    2 repos             ░░░░░░░░░░░�
 ## 📈 Extra WakaTime Insights
 
 <!--START_SECTION:waka-extra-->
-![🔥 Current Streak](https://img.shields.io/badge/%F0%9F%94%A5%20Current%20Streak-22%20days-orange?style=flat)
+![🔥 Current Streak](https://img.shields.io/badge/%F0%9F%94%A5%20Current%20Streak-23%20days-orange?style=flat)
 
-![🏆 WakaTime Global Rank](https://img.shields.io/badge/%F0%9F%8F%86%20WakaTime%20Global%20Rank-%23278-yellow?style=flat)
+![🏆 WakaTime Global Rank](https://img.shields.io/badge/%F0%9F%8F%86%20WakaTime%20Global%20Rank-%23305-yellow?style=flat)
 
 🗂️ **My Coding Categories (Last 7 Days)** 
 
 ```text
-AI Coding                45 hrs 13 mins       ████████████████████░░░░░   78.29 % 
-Browsing                 7 hrs 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Coding                   3 hrs 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
-Code Reviewing           1 hr 26 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
+AI Coding                41 hrs 40 mins       ██████████████████░░░░░░░   73.92 % 
+Browsing                 8 hrs 20 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Coding                   4 hrs 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.33 % 
+Code Reviewing           1 hr 59 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 Writing Docs             7 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
-Writing Tests            0 secs               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Writing Tests            6 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 ```
 
 📚 **Libraries & Dependencies (Last 7 Days)** 
 
 ```text
-react-native             4 hrs 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
-react                    4 hrs 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
-lucide-react-native      3 hrs 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-money                    2 hrs 26 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
-use-theme                2 hrs 6 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
-notice                   1 hr 59 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-date-fns                 1 hr 55 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
-changes                  1 hr 45 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+react-native             4 hrs 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
+react                    4 hrs 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+lucide-react-native      3 hrs 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+money                    2 hrs 26 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+use-theme                2 hrs 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+notice                   2 hrs 14 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+date-fns                 2 hrs 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+toast                    2 hrs                ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
 ```
 
 💻 **Machines (Last 7 Days)** 
 
 ```text
-Kolaborates-MacBook-Air. 57 hrs 45 mins       █████████████████████████   100.00 % 
+Kolaborates-MacBook-Air. 56 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 <!--END_SECTION:waka-extra-->
